@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:08:51.547817Z",
+ "generated_at": "2026-12-22T08:43:47.440877Z",
  "verdict": 1,
  "verdict_label": "NEWS FOUND",
  "verdict_events": [
@@ -21,20 +21,20 @@
   "reported": 188,
   "signals": 0,
   "new_24h": 2,
-  "upcoming_events": 81,
-  "sf_bay": 102,
+  "upcoming_events": 80,
+  "sf_bay": 103,
   "la": 3,
   "alerts_sent_this_run": 5,
-  "sources_polled": 2556
+  "sources_polled": 2570
  },
  "collector_stats": {
-  "google_news": 293,
+  "google_news": 301,
   "rss": 358,
   "sites": 1454,
   "reddit": 0,
   "bluesky": 394,
-  "gdelt": 11,
-  "bing_news": 42,
+  "gdelt": 15,
+  "bing_news": 44,
   "mobilize": 4
  },
  "events": [
@@ -1951,6 +1951,95 @@
    "url_is_direct": 1
   },
   {
+   "event_key": "sf_bay|undated|anthropic|[\"'ban\", '19th', '2tn', 'about']",
+   "title": "Anti-AI protestors take up hunger strike in front of Anthropic\u2019s San Francisco headquarters - KALW",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHhYRkxNU1RpZ0JLbUZVMkdKSUFLb2ZHX3p3TFVseDBiSWs3M3BfUGhMRFZ4MTJaRFVGTEtEeG1oVjRmYWlXT0dzX29uaHk3UHpYMXNmeG9aZFQ1XzFGSFR5QUQtbTdjblVzRmVnZk1haFN3Q0pSeTNLV2JRQ0VvTEh4SXBzSWRwS0RXYUlPQWtQcmdCcTk0NG0ySXF1ZEM0aDNDQVhWZVBXSkU5ZmRLUUhSY3lFUnhSemtHMVVPa1FZWThZNW5kUGFXSTR1bmZ5OWc?oc=5",
+   "score": 100,
+   "status": "REPORTED",
+   "region": "sf_bay",
+   "place": "san francisco",
+   "target": "anthropic",
+   "event_date": null,
+   "temporality": "unknown",
+   "source_count": 21,
+   "sources": [
+    "Bing News: \"AI protest\"",
+    "Bing News: \"protest\" \"Anthropic\" office",
+    "Bing News: protest artificial intelligence rally",
+    "Bluesky: AI protest San Francisco",
+    "Bluesky: protest Anthropic",
+    "Bluesky: protest OpenAI",
+    "Google News: \"anti-AI\" rally OR march",
+    "Google News: \"protest\" \"Anthropic\" office",
+    "SFist RSS"
+   ],
+   "reasons": [
+    "high-signal phrase: ai protest, anti-ai protest",
+    "AI subject: ai, anthropic",
+    "protest action: protest, strike, hunger strike",
+    "anti-AI stance: anti-ai",
+    "AI and protest terms in close proximity",
+    "priority geography: san francisco",
+    "core anti-AI / protest-wire source"
+   ],
+   "first_seen": "2026-12-20T07:50:53.552344",
+   "last_seen": "2026-12-22T08:43:35.159014",
+   "alerted": 0,
+   "alerted_at": null,
+   "event_time": null,
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHhYRkxNU1RpZ0JLbUZVMkdKSUFLb2ZHX3p3TFVseDBiSWs3M3BfUGhMRFZ4MTJaRFVGTEtEeG1oVjRmYWlXT0dzX29uaHk3UHpYMXNmeG9aZFQ1XzFGSFR5QUQtbTdjblVzRmVnZk1haFN3Q0pSeTNLV2JRQ0VvTEh4SXBzSWRwS0RXYUlPQWtQcmdCcTk0NG0ySXF1ZEM0aDNDQVhWZVBXSkU5ZmRLUUhSY3lFUnhSemtHMVVPa1FZWThZNW5kUGFXSTR1bmZ5OWc?oc=5",
+     "source": "Google News: \"anti-AI\" rally OR march",
+     "title": "Anti-AI protestors take up hunger strike in front of Anthropic\u2019s San Francisco headquarters - KALW",
+     "direct": true
+    },
+    {
+     "url": "https://sfist.com/2026/12/19/former-ai-safety-researcher-hospitalized-ending-26-day-hunger-strike-at-anthropic-hq/",
+     "source": "SFist RSS",
+     "title": "Former AI Safety Researcher Hospitalized, Ending 26-Day Hunger Strike at Anthropic HQ",
+     "direct": true
+    },
+    {
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a382be4574271b6f481337f5da39b&url=https%3a%2f%2fwww.kalw.org%2fbay-area-news%2f2026-12-16%2fanti-ai-protestors-take-up-hunger-strike-in-front-of-anthropics-san-francisco-headquarters&c=4669892510401390525&mkt=en-us",
+     "source": "Bing News: \"protest\" \"Anthropic\" office",
+     "title": "Anti-AI protestors take up hunger strike in front of Anthropic\u2019s San Francisco headquarters",
+     "direct": true
+    },
+    {
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a382be4574271b6f481337f5da39b&url=https%3a%2f%2fwww.kqed.org%2fnews%2f12110643%2ffour-arrests-in-san-francisco-protest-outside-anthropic-headquarters-after-ipo&c=9002096907930523460&mkt=en-us",
+     "source": "Bing News: \"protest\" \"Anthropic\" office",
+     "title": "4 Arrests in San Francisco Protest Outside Anthropic Headquarters After IPO",
+     "direct": true
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVzR3bmplT0V4RUNHQzljS1Z3SG8zZEM4aUlzajBucTNMb1VrdHRSRERyYXpLcjgwWkExWWZCQ2ZhMGhuMWhzbGk2blhiTkVHcmhtZ25LNEZybVBnU1Eyazh3clNxTXJESWVvVHNySVFaZXlEd0FwRHVSMEx5Sy1iS0d4czBpdml2RVNBTkp2WHpjZ2NzZW9wcDVyWS1iWUJLajVPZmwtVmZackliTFh0MUtPcWk?oc=5",
+     "source": "Google News: \"protest\" \"Anthropic\" office",
+     "title": "Hunger striker outside Anthropic's San Francisco office ends 25-day fast over AI safety - Startup Fortune",
+     "direct": true
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd296d1BiaVVtem91c1A0TmtnUFdrR0dHODBPRzlnQ2xYdmJKWmRuU00zX3l5YU1NUHlTeVhqdUljekE1QXhfRU1hYXl3SklmWDV6UnlSTkxDU3ZyWUMzbVpJa0JKanRVdkhZdUtta0lHejU5dXk2Q0NzUXEza05abWktSWFVYTdnTGozeGZBM00xTWVEWEI4?oc=5",
+     "source": "Google News: \"protest\" \"Anthropic\" office",
+     "title": "Anthropic hunger striker nears four weeks without food in San Francisco - MLQ.ai",
+     "direct": true
+    },
+    {
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a382be4574271b6f481337f5da39b&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fus-protest-news-protest-outside-anthropic-headquarters-in-california-after-us-2tn-ipo-debut%2fvi-AA2hQJti&c=5616586734779525288&mkt=en-us",
+     "source": "Bing News: \"protest\" \"Anthropic\" office",
+     "title": "US protest news | Protest outside Anthropic headquarters in California after US $2TN IPO debut",
+     "direct": true
+    },
+    {
+     "url": "https://bsky.app/profile/sf.gazetteer.co/post/3n3rzlq4c3c2z",
+     "source": "Bluesky: protest Anthropic",
+     "title": "Turns out, Anthropic HQ is a perfect place to panhandle. We met a man who told us all about the surge of cash (and food)",
+     "direct": true
+    }
+   ],
+   "url_is_direct": 1
+  },
+  {
    "event_key": "sf_bay|undated|openai|['200', '2026', '2187599', '3rd']",
    "title": "Hundreds of protesters march to OpenAI and Anthropic offices, say they want AI race to stop now ->India Today | More on \"AI safety protest San Francisco\" at BigEarthData.ai | #ArtificialIntelligence #",
    "url": "https://bsky.app/profile/bigearthdata.ai/post/3mhpja6taoq2d",
@@ -2294,95 +2383,6 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVY1NDBzVEtXVVViaEp5OGpyRkFJU21obFdXb3lIcm1rZ09YYjR6aVdzS055OGxzeldJQ1BPckszQnMzTUowRklTajl0LTU5anhUX2J1cUdLYXB4VFRjNzRzMTBIdHkydTUzNXFBTHBOb2lPUW9hRkdfMlFYQmdmNllxUjc5OXc?oc=5",
      "source": "Google News: protest artificial intelligence rally",
      "title": "Anthropic IPO Draws Protests Over AI Safety and Healthcare - Unite.AI",
-     "direct": true
-    }
-   ],
-   "url_is_direct": 1
-  },
-  {
-   "event_key": "sf_bay|undated|anthropic|[\"'ban\", '19th', '2tn', 'about']",
-   "title": "Anti-AI protestors take up hunger strike in front of Anthropic\u2019s San Francisco headquarters - KALW",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHhYRkxNU1RpZ0JLbUZVMkdKSUFLb2ZHX3p3TFVseDBiSWs3M3BfUGhMRFZ4MTJaRFVGTEtEeG1oVjRmYWlXT0dzX29uaHk3UHpYMXNmeG9aZFQ1XzFGSFR5QUQtbTdjblVzRmVnZk1haFN3Q0pSeTNLV2JRQ0VvTEh4SXBzSWRwS0RXYUlPQWtQcmdCcTk0NG0ySXF1ZEM0aDNDQVhWZVBXSkU5ZmRLUUhSY3lFUnhSemtHMVVPa1FZWThZNW5kUGFXSTR1bmZ5OWc?oc=5",
-   "score": 100,
-   "status": "REPORTED",
-   "region": "sf_bay",
-   "place": "san francisco",
-   "target": "anthropic",
-   "event_date": null,
-   "temporality": "unknown",
-   "source_count": 19,
-   "sources": [
-    "Bing News: \"protest\" \"Anthropic\" office",
-    "Bing News: protest artificial intelligence rally",
-    "Bluesky: AI protest San Francisco",
-    "Bluesky: protest Anthropic",
-    "Bluesky: protest OpenAI",
-    "Google News: \"anti-AI\" rally OR march",
-    "Google News: \"protest\" \"Anthropic\" office",
-    "Google News: \"protest\" \"OpenAI\" headquarters",
-    "SFist RSS"
-   ],
-   "reasons": [
-    "high-signal phrase: ai protest, anti-ai protest",
-    "AI subject: ai, anthropic",
-    "protest action: protest, strike, hunger strike",
-    "anti-AI stance: anti-ai",
-    "AI and protest terms in close proximity",
-    "priority geography: san francisco",
-    "core anti-AI / protest-wire source"
-   ],
-   "first_seen": "2026-12-20T07:50:53.552344",
-   "last_seen": "2026-12-21T08:39:51.577278",
-   "alerted": 0,
-   "alerted_at": null,
-   "event_time": null,
-   "links": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHhYRkxNU1RpZ0JLbUZVMkdKSUFLb2ZHX3p3TFVseDBiSWs3M3BfUGhMRFZ4MTJaRFVGTEtEeG1oVjRmYWlXT0dzX29uaHk3UHpYMXNmeG9aZFQ1XzFGSFR5QUQtbTdjblVzRmVnZk1haFN3Q0pSeTNLV2JRQ0VvTEh4SXBzSWRwS0RXYUlPQWtQcmdCcTk0NG0ySXF1ZEM0aDNDQVhWZVBXSkU5ZmRLUUhSY3lFUnhSemtHMVVPa1FZWThZNW5kUGFXSTR1bmZ5OWc?oc=5",
-     "source": "Google News: \"anti-AI\" rally OR march",
-     "title": "Anti-AI protestors take up hunger strike in front of Anthropic\u2019s San Francisco headquarters - KALW",
-     "direct": true
-    },
-    {
-     "url": "https://sfist.com/2026/12/19/former-ai-safety-researcher-hospitalized-ending-26-day-hunger-strike-at-anthropic-hq/",
-     "source": "SFist RSS",
-     "title": "Former AI Safety Researcher Hospitalized, Ending 26-Day Hunger Strike at Anthropic HQ",
-     "direct": true
-    },
-    {
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28e5cb2d264bceb9678b9617cc08c7&url=https%3a%2f%2fwww.kqed.org%2fnews%2f12110643%2ffour-arrests-in-san-francisco-protest-outside-anthropic-headquarters-after-ipo&c=9002096907930523460&mkt=en-us",
-     "source": "Bing News: \"protest\" \"Anthropic\" office",
-     "title": "4 Arrests in San Francisco Protest Outside Anthropic Headquarters After IPO",
-     "direct": true
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVzR3bmplT0V4RUNHQzljS1Z3SG8zZEM4aUlzajBucTNMb1VrdHRSRERyYXpLcjgwWkExWWZCQ2ZhMGhuMWhzbGk2blhiTkVHcmhtZ25LNEZybVBnU1Eyazh3clNxTXJESWVvVHNySVFaZXlEd0FwRHVSMEx5Sy1iS0d4czBpdml2RVNBTkp2WHpjZ2NzZW9wcDVyWS1iWUJLajVPZmwtVmZackliTFh0MUtPcWk?oc=5",
-     "source": "Google News: \"protest\" \"Anthropic\" office",
-     "title": "Hunger striker outside Anthropic's San Francisco office ends 25-day fast over AI safety - Startup Fortune",
-     "direct": true
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd296d1BiaVVtem91c1A0TmtnUFdrR0dHODBPRzlnQ2xYdmJKWmRuU00zX3l5YU1NUHlTeVhqdUljekE1QXhfRU1hYXl3SklmWDV6UnlSTkxDU3ZyWUMzbVpJa0JKanRVdkhZdUtta0lHejU5dXk2Q0NzUXEza05abWktSWFVYTdnTGozeGZBM00xTWVEWEI4?oc=5",
-     "source": "Google News: \"protest\" \"OpenAI\" headquarters",
-     "title": "Anthropic hunger striker nears four weeks without food in San Francisco - MLQ.ai",
-     "direct": true
-    },
-    {
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28e5cb2d264bceb9678b9617cc08c7&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fus-protest-news-protest-outside-anthropic-headquarters-in-california-after-us-2tn-ipo-debut%2fvi-AA2hQJti&c=5616586734779525288&mkt=en-us",
-     "source": "Bing News: \"protest\" \"Anthropic\" office",
-     "title": "US protest news | Protest outside Anthropic headquarters in California after US $2TN IPO debut",
-     "direct": true
-    },
-    {
-     "url": "https://bsky.app/profile/sf.gazetteer.co/post/3n3rzlq4c3c2z",
-     "source": "Bluesky: protest Anthropic",
-     "title": "Turns out, Anthropic HQ is a perfect place to panhandle. We met a man who told us all about the surge of cash (and food)",
-     "direct": true
-    },
-    {
-     "url": "https://bsky.app/profile/druce.ai/post/3n2qrtaqs3q23",
-     "source": "Bluesky: AI protest San Francisco",
-     "title": "Former Anthropic researcher Jacob Coxon leads 'Ban RSI' protest at Anthropic's San Francisco office on its IPO day",
      "direct": true
     }
    ],
@@ -7766,72 +7766,6 @@
    "url_is_direct": 1
   },
   {
-   "event_key": "sf_bay|undated|openai|[\"'extinction'\", '2026', 'anthropic', 'anti']",
-   "title": "San Francisco Chronicle 17 Sep 2026 Protesters call on S.F. OpenAI, Anthropic employees to quit their jobs over 'extinction' fears",
-   "url": "https://www.sfchronicle.com/bayarea/article/open-ai-anthropic-extinction-protest-22435148.php",
-   "score": 100,
-   "status": "REPORTED",
-   "region": "sf_bay",
-   "place": "san francisco",
-   "target": "openai",
-   "event_date": null,
-   "temporality": "past",
-   "source_count": 7,
-   "sources": [
-    "Bing News: \"protest\" \"Anthropic\" office",
-    "Google News: \"protest\" \"OpenAI\" headquarters",
-    "Stop The Race"
-   ],
-   "reasons": [
-    "high-signal phrase: ai protest, anti-ai protest",
-    "AI subject: ai, openai, anthropic, deepmind",
-    "protest action: protest, protester, protesters, march",
-    "anti-AI stance: anti-ai",
-    "AI and protest terms in close proximity",
-    "priority geography: san francisco",
-    "core anti-AI / protest-wire source",
-    "retrospective coverage (protest already happened)"
-   ],
-   "first_seen": "2026-12-15T04:45:49.917478",
-   "last_seen": "2026-12-21T22:08:38.883479",
-   "alerted": 0,
-   "alerted_at": null,
-   "event_time": null,
-   "links": [
-    {
-     "url": "https://www.sfchronicle.com/bayarea/article/open-ai-anthropic-extinction-protest-22435148.php",
-     "source": "Stop The Race",
-     "title": "San Francisco Chronicle 17 Sep 2026 Protesters call on S.F. OpenAI, Anthropic employees to quit their jobs over 'extinct",
-     "direct": true
-    },
-    {
-     "url": "https://www.sfchronicle.com/tech/article/san-francisco-ai-protest-22340835.php",
-     "source": "Stop The Race",
-     "title": "San Francisco Chronicle 11 Jul 2026 S.F. protesters march on OpenAI, Anthropic and Google DeepMind to demand: \u2018Stop the ",
-     "direct": true
-    },
-    {
-     "url": "https://sfstandard.com/2026/07/11/anti-ai-protest-openai-anthropic-google-san-francisco/",
-     "source": "Stop The Race",
-     "title": "The San Francisco Standard 11 Jul 2026 SF's anti-AI protesters just marched past three tech giants",
-     "direct": true
-    },
-    {
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29a35b67314339aa21fab06a7fd6c4&url=https%3a%2f%2fwww.financialexpress.com%2fworld-news%2fus-news%2fstop-ai-race-workers-students-protest-at-openai-anthropic-googles-us-offices-as-layoffs-surge%2f4289945%2f%3fref%3dworld_hp&c=14331772073746055849&mkt=en-us",
-     "source": "Bing News: \"protest\" \"Anthropic\" office",
-     "title": "\u2018Stop AI Race\u2019: Workers, students protest at OpenAI, Anthropic, Google\u2019s US offices as layoffs surge",
-     "direct": true
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ2NsTm02Zm1HTTlqWU1pODVGSnFCU3NOSXNTN0N6Tk9CWDh5TEdqVE9peXNuVXdVczl3Ni1nc2M3Znc0cnoxV0k1a2oyM1U1UU8tOVNPTmo4SW5xUklEcXFTOEZkQmFsem0xaHp4TGRpWXFyeUZnOGF2UXAzUk9LUnRnTWx1WktIMF9CSG1BVnc4MlZZbHBUZ3FUOTM4aDBMbGQyOEp3LUh3Rnc?oc=5",
-     "source": "Google News: \"protest\" \"OpenAI\" headquarters",
-     "title": "Parents Protest OpenAI HQ in San Francisco Over AI Safety - Hoodline",
-     "direct": true
-    }
-   ],
-   "url_is_direct": 1
-  },
-  {
    "event_key": "sf_bay|undated|openai|[\"'rosa\", '12th', '2024', '2025']",
    "title": "\u2018I\u2019m not the one that should be in jail\u2019: OpenAI protester, 69, turns herself in - The San Francisco Standard",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWC1tTWU4VE9rTVhPdk9TeWg1XzFUZjc2ZXREUXNIVFM2WmtZT2hxMXozanBTNUVneFM3a3RZcnlxY012ampMX2NWYjFDU0RvZzhxT0d3dnVGeHhac3U1MWdnODB5M2R5RWJXYmtZRnRCWVBMRm00NWU1RnBkNkpqZVhQa29YNVNlbWs0c2Z3?oc=5",
@@ -8112,6 +8046,65 @@
      "url": "https://bsky.app/profile/accept-not-except.bsky.social/post/3my6cdv2jc22s",
      "source": "Bluesky: AI protest",
      "title": "The Riot part was probably started by the far right, just like the white supremacists did during George Floyd peaceful p",
+     "direct": true
+    }
+   ],
+   "url_is_direct": 1
+  },
+  {
+   "event_key": "sf_bay|undated|openai|[\"'extinction'\", '2026', 'anthropic', 'anti']",
+   "title": "San Francisco Chronicle 17 Sep 2026 Protesters call on S.F. OpenAI, Anthropic employees to quit their jobs over 'extinction' fears",
+   "url": "https://www.sfchronicle.com/bayarea/article/open-ai-anthropic-extinction-protest-22435148.php",
+   "score": 100,
+   "status": "REPORTED",
+   "region": "sf_bay",
+   "place": "san francisco",
+   "target": "openai",
+   "event_date": null,
+   "temporality": "past",
+   "source_count": 6,
+   "sources": [
+    "Google News: \"protest\" \"OpenAI\" headquarters",
+    "Stop The Race"
+   ],
+   "reasons": [
+    "high-signal phrase: ai protest, anti-ai protest",
+    "AI subject: ai, openai, anthropic, deepmind",
+    "protest action: protest, protester, protesters, march",
+    "anti-AI stance: anti-ai",
+    "AI and protest terms in close proximity",
+    "priority geography: san francisco",
+    "core anti-AI / protest-wire source",
+    "retrospective coverage (protest already happened)"
+   ],
+   "first_seen": "2026-12-15T04:45:49.917478",
+   "last_seen": "2026-12-22T08:43:35.159230",
+   "alerted": 0,
+   "alerted_at": null,
+   "event_time": null,
+   "links": [
+    {
+     "url": "https://www.sfchronicle.com/bayarea/article/open-ai-anthropic-extinction-protest-22435148.php",
+     "source": "Stop The Race",
+     "title": "San Francisco Chronicle 17 Sep 2026 Protesters call on S.F. OpenAI, Anthropic employees to quit their jobs over 'extinct",
+     "direct": true
+    },
+    {
+     "url": "https://www.sfchronicle.com/tech/article/san-francisco-ai-protest-22340835.php",
+     "source": "Stop The Race",
+     "title": "San Francisco Chronicle 11 Jul 2026 S.F. protesters march on OpenAI, Anthropic and Google DeepMind to demand: \u2018Stop the ",
+     "direct": true
+    },
+    {
+     "url": "https://sfstandard.com/2026/07/11/anti-ai-protest-openai-anthropic-google-san-francisco/",
+     "source": "Stop The Race",
+     "title": "The San Francisco Standard 11 Jul 2026 SF's anti-AI protesters just marched past three tech giants",
+     "direct": true
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ2NsTm02Zm1HTTlqWU1pODVGSnFCU3NOSXNTN0N6Tk9CWDh5TEdqVE9peXNuVXdVczl3Ni1nc2M3Znc0cnoxV0k1a2oyM1U1UU8tOVNPTmo4SW5xUklEcXFTOEZkQmFsem0xaHp4TGRpWXFyeUZnOGF2UXAzUk9LUnRnTWx1WktIMF9CSG1BVnc4MlZZbHBUZ3FUOTM4aDBMbGQyOEp3LUh3Rnc?oc=5",
+     "source": "Google News: \"protest\" \"OpenAI\" headquarters",
+     "title": "Parents Protest OpenAI HQ in San Francisco Over AI Safety - Hoodline",
      "direct": true
     }
    ],
@@ -9856,6 +9849,65 @@
      "url": "https://bsky.app/profile/pauseai-uk.bsky.social/post/3n24ypwmjwp2n",
      "source": "Bluesky: PauseAI",
      "title": "Join us. \ud83d\udccd All Souls\u2019 Place, London \ud83d\udd5b Midday, Saturday 21 November https://pauseai.uk/protests/march-against-ai-extincti",
+     "direct": true
+    }
+   ],
+   "url_is_direct": 1
+  },
+  {
+   "event_key": "sf_bay|undated|general|['2026', 'area', 'bay', 'california']",
+   "title": "Kaiser nurses in Bay Area go on strike to protest AI - The Press Democrat",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYkxSek4tUlk1dXdYbDRQNEI4aWhUWmI5ZkU2WUR5emdia3hjbktjbHBiXzZXTmhVNVY1b3cxU1F3TDJQeEVWVDJvT3NpbWJROHJpVm5HYW1EYk8tWGp6RVFRVmhHc1BLTTdRaVVjWkEtd0JCTUMweFNlS2twc1ZIUV8yVzdyb2w0WVlXVlcybnZtZWhlSnhGV3N4RTB4R2h1c19tQVFB?oc=5",
+   "score": 100,
+   "status": "REPORTED",
+   "region": "sf_bay",
+   "place": "bay area",
+   "target": "general",
+   "event_date": null,
+   "temporality": "unknown",
+   "source_count": 4,
+   "sources": [
+    "48 Hills RSS",
+    "Bluesky: AI protest",
+    "Google News: picket AI company San Francisco",
+    "Google News: protest artificial intelligence rally"
+   ],
+   "reasons": [
+    "high-signal phrase: protest ai",
+    "AI subject: ai",
+    "protest action: protest, strike",
+    "AI and protest terms in close proximity",
+    "priority geography: bay area",
+    "core anti-AI / protest-wire source"
+   ],
+   "first_seen": "2026-12-22T08:43:35.159285",
+   "last_seen": "2026-12-22T08:43:35.159285",
+   "alerted": 0,
+   "alerted_at": null,
+   "event_time": null,
+   "links": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYkxSek4tUlk1dXdYbDRQNEI4aWhUWmI5ZkU2WUR5emdia3hjbktjbHBiXzZXTmhVNVY1b3cxU1F3TDJQeEVWVDJvT3NpbWJROHJpVm5HYW1EYk8tWGp6RVFRVmhHc1BLTTdRaVVjWkEtd0JCTUMweFNlS2twc1ZIUV8yVzdyb2w0WVlXVlcybnZtZWhlSnhGV3N4RTB4R2h1c19tQVFB?oc=5",
+     "source": "Google News: protest artificial intelligence rally",
+     "title": "Kaiser nurses in Bay Area go on strike to protest AI - The Press Democrat",
+     "direct": true
+    },
+    {
+     "url": "https://bsky.app/profile/cfarivar.bsky.social/post/3n57cxpen3k2u",
+     "source": "Bluesky: AI protest",
+     "title": "Kaiser nurses in Bay Area go on strike to protest AI www.mercurynews.com/2026/12/21/k...",
+     "direct": true
+    },
+    {
+     "url": "https://48hills.org/2026/12/kaiser-nurses-strike-over-lack-of-ai-guardrails/",
+     "source": "48 Hills RSS",
+     "title": "Kaiser nurses strike over lack of AI guardrails",
+     "direct": true
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmk3QnJ6NWUwaVViVU1vakw5NlNmUEtQcnVKRGlzaWdaR2FrQlliYXloWnlkZXRwVTQ4Si01MTBFTjBhUm9DSGJ3djRtTjlQUzBSc2R2M3BHZWFQVEpjb3dEWmYtazhQVTFOLVo3cHhJbi1kUkp5Yko2V0F3R3RXV2ZyVnhCQQ?oc=5",
+     "source": "Google News: picket AI company San Francisco",
+     "title": "Kaiser nurses plan holiday strike at California hospitals, including in Bay Area, over AI use - San Francisco Chronicle",
      "direct": true
     }
    ],
@@ -13087,7 +13139,7 @@
     "retrospective coverage (protest already happened)"
    ],
    "first_seen": "2026-09-25T13:27:42.593722",
-   "last_seen": "2026-12-21T22:08:38.883570",
+   "last_seen": "2026-12-22T08:43:35.159356",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -13139,47 +13191,39 @@
     }
    ],
    "url_is_direct": 1
-  },
-  {
-   "event_key": "unknown|undated|datacenter|['another', 'but', 'completely', 'crowd']",
-   "title": "Decels rush the stage at another AI event, but this time they are completely drowned out by the crowd that are tired their nonsense. Glad to see neo-luddites being given the kind of response that they deserve.",
-   "url": "https://www.reddit.com/r/accelerate/comments/1wriuq3/decels_rush_the_stage_at_another_ai_event_but/",
-   "score": 100,
-   "status": "REPORTED",
-   "region": "unknown",
-   "place": "",
-   "target": "datacenter",
-   "event_date": null,
-   "temporality": "upcoming",
-   "source_count": 1,
-   "sources": [
-    "Reddit search: anti-AI protest"
-   ],
-   "reasons": [
-    "high-signal phrase: ai protest, anti-ai protest",
-    "AI subject: ai, data center",
-    "protest action: protest, protester, protesters",
-    "anti-AI stance: anti-ai",
-    "AI and protest terms in close proximity",
-    "forward-looking language (protest has not happened yet)"
-   ],
-   "first_seen": "2026-09-29T23:39:05.087021",
-   "last_seen": "2026-10-03T07:51:35.328343",
-   "alerted": 0,
-   "alerted_at": null,
-   "event_time": null,
-   "links": [
-    {
-     "url": "https://www.reddit.com/r/accelerate/comments/1wriuq3/decels_rush_the_stage_at_another_ai_event_but/",
-     "source": "Reddit search: anti-AI protest",
-     "title": "Decels rush the stage at another AI event, but this time they are completely drowned out by the crowd that are tired the",
-     "direct": true
-    }
-   ],
-   "url_is_direct": 1
   }
  ],
  "items": [
+  {
+   "fingerprint": "80cb048644fc8f271ffa5872b18855be",
+   "title": "Kaiser nurses in Bay Area go on strike to protest AI - The Press Democrat",
+   "summary": "Kaiser nurses in Bay Area go on strike to protest AI &nbsp;&nbsp; The Press Democrat",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYkxSek4tUlk1dXdYbDRQNEI4aWhUWmI5ZkU2WUR5emdia3hjbktjbHBiXzZXTmhVNVY1b3cxU1F3TDJQeEVWVDJvT3NpbWJROHJpVm5HYW1EYk8tWGp6RVFRVmhHc1BLTTdRaVVjWkEtd0JCTUMweFNlS2twc1ZIUV8yVzdyb2w0WVlXVlcybnZtZWhlSnhGV3N4RTB4R2h1c19tQVFB?oc=5",
+   "source": "Google News: protest artificial intelligence rally",
+   "source_type": "news_search",
+   "score": 100,
+   "status": "REPORTED",
+   "region": "sf_bay",
+   "place": "bay area",
+   "event_date": null,
+   "is_future": 0,
+   "temporality": "unknown",
+   "reasons": [
+    "high-signal phrase: protest ai",
+    "AI subject: ai",
+    "protest action: protest, strike",
+    "AI and protest terms in close proximity",
+    "priority geography: bay area",
+    "core anti-AI / protest-wire source"
+   ],
+   "published": "2026-12-22T02:52:52",
+   "first_seen": "2026-12-22T08:43:35.143780",
+   "last_seen": "2026-12-22T08:43:35.143780",
+   "alerted": 0,
+   "alerted_at": null,
+   "event_time": null,
+   "url_is_direct": 1
+  },
   {
    "fingerprint": "db9ca5fd0082e7f6de3219bc3e874e77",
    "title": "Kaiser nurses in Bay Area go on strike to protest AI www.mercurynews.com/2026/12/21/k...",
@@ -13203,7 +13247,7 @@
    ],
    "published": "2026-12-21T19:54:55.486000",
    "first_seen": "2026-12-21T22:08:38.874491",
-   "last_seen": "2026-12-21T22:08:38.874491",
+   "last_seen": "2026-12-22T08:43:35.145860",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -13233,7 +13277,7 @@
    ],
    "published": "2026-12-19T23:49:14",
    "first_seen": "2026-12-20T07:50:53.540520",
-   "last_seen": "2026-12-21T22:08:38.873864",
+   "last_seen": "2026-12-22T08:43:35.144510",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -13264,7 +13308,7 @@
    ],
    "published": "2026-12-16T22:34:00",
    "first_seen": "2026-12-20T07:50:53.540283",
-   "last_seen": "2026-12-21T08:39:51.568476",
+   "last_seen": "2026-12-22T08:43:35.144001",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -13324,7 +13368,7 @@
    ],
    "published": "2026-12-16T14:34:00",
    "first_seen": "2026-12-17T01:27:30.496732",
-   "last_seen": "2026-12-20T14:18:31.364628",
+   "last_seen": "2026-12-22T08:43:35.147914",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -13569,11 +13613,11 @@
     "priority geography: san francisco",
     "concrete logistics (address / meet-up time)",
     "noise terms: ipo",
-    "stale (32d old) \u2014 already happened"
+    "stale (33d old) \u2014 already happened"
    ],
    "published": "2026-11-20T08:05:24",
    "first_seen": "2026-11-20T09:54:37.285519",
-   "last_seen": "2026-12-21T22:08:38.875213",
+   "last_seen": "2026-12-22T08:43:35.146896",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -15183,7 +15227,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-23T07:37:16.281944",
-   "last_seen": "2026-12-21T22:08:38.874327",
+   "last_seen": "2026-12-22T08:43:35.144903",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -15215,7 +15259,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-23T07:37:16.281918",
-   "last_seen": "2026-12-21T22:08:38.874319",
+   "last_seen": "2026-12-22T08:43:35.144887",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -15247,7 +15291,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-23T07:37:16.281892",
-   "last_seen": "2026-12-21T22:08:38.874305",
+   "last_seen": "2026-12-22T08:43:35.144863",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -15279,7 +15323,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-23T07:37:16.281825",
-   "last_seen": "2026-12-21T22:08:38.874289",
+   "last_seen": "2026-12-22T08:43:35.144830",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -15311,7 +15355,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-23T07:37:16.281764",
-   "last_seen": "2026-12-21T22:08:38.874261",
+   "last_seen": "2026-12-22T08:43:35.144739",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -17593,7 +17637,7 @@
    ],
    "published": "2026-12-17T12:01:18",
    "first_seen": "2026-12-18T23:34:33.367487",
-   "last_seen": "2026-12-21T22:08:38.873202",
+   "last_seen": "2026-12-22T08:43:35.143279",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -17870,7 +17914,7 @@
    ],
    "published": "2026-11-19T16:47:00",
    "first_seen": "2026-11-20T09:54:37.286810",
-   "last_seen": "2026-12-21T22:08:38.875622",
+   "last_seen": "2026-12-22T08:43:35.147823",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -17930,7 +17974,7 @@
    ],
    "published": "2026-09-17T14:45:00",
    "first_seen": "2026-09-17T22:52:30.177206",
-   "last_seen": "2026-12-21T22:08:38.875539",
+   "last_seen": "2026-12-22T08:43:35.147522",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -18533,7 +18577,7 @@
    ],
    "published": "2026-12-15T21:59:00",
    "first_seen": "2026-12-16T03:39:54.006188",
-   "last_seen": "2026-12-21T22:08:38.873774",
+   "last_seen": "2026-12-22T08:43:35.144117",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -18745,7 +18789,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-23T07:37:16.281850",
-   "last_seen": "2026-12-21T22:08:38.874297",
+   "last_seen": "2026-12-22T08:43:35.144846",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -18956,7 +19000,7 @@
    ],
    "published": "2025-02-22T21:37:00",
    "first_seen": "2026-11-12T09:34:20.147080",
-   "last_seen": "2026-12-21T22:08:38.875691",
+   "last_seen": "2026-12-22T08:43:35.147618",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -20270,11 +20314,11 @@
     "protest action: protest, protests",
     "anti-AI stance: stop ai, anti-ai",
     "AI and protest terms in close proximity",
-    "stale (664d old) \u2014 already happened"
+    "stale (665d old) \u2014 already happened"
    ],
    "published": "2025-02-25T07:28:00",
    "first_seen": "2026-07-29T19:39:45.064934",
-   "last_seen": "2026-12-21T22:08:38.875775",
+   "last_seen": "2026-12-22T08:43:35.147784",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -20303,7 +20347,7 @@
    ],
    "published": null,
    "first_seen": "2026-07-29T06:33:32.355187",
-   "last_seen": "2026-12-21T22:08:38.874105",
+   "last_seen": "2026-12-22T08:43:35.145325",
    "alerted": 1,
    "alerted_at": null,
    "event_time": null,
@@ -21109,7 +21153,7 @@
    ],
    "published": "2026-12-19T20:16:53",
    "first_seen": "2026-12-19T22:58:29.803984",
-   "last_seen": "2026-12-21T22:08:38.873416",
+   "last_seen": "2026-12-22T08:43:35.143102",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -21295,7 +21339,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-25T07:23:09.086834",
-   "last_seen": "2026-12-21T22:08:38.874374",
+   "last_seen": "2026-12-22T08:43:35.144987",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -21448,7 +21492,7 @@
    ],
    "published": null,
    "first_seen": "2026-08-25T03:09:04.068538",
-   "last_seen": "2026-12-21T22:08:38.874387",
+   "last_seen": "2026-12-22T08:43:35.145011",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -21625,7 +21669,7 @@
    ],
    "published": null,
    "first_seen": "2026-09-23T07:37:16.281803",
-   "last_seen": "2026-12-21T22:08:38.874282",
+   "last_seen": "2026-12-22T08:43:35.144805",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -21652,11 +21696,11 @@
     "anti-AI stance: against ai",
     "AI and protest terms in close proximity",
     "priority geography: la",
-    "stale (95d old) \u2014 already happened"
+    "stale (96d old) \u2014 already happened"
    ],
    "published": "2026-09-17T01:37:43.759000",
    "first_seen": "2026-09-17T07:25:28.870758",
-   "last_seen": "2026-12-21T22:08:38.875413",
+   "last_seen": "2026-12-22T08:43:35.147275",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -22403,7 +22447,7 @@
    ],
    "published": null,
    "first_seen": "2026-07-29T06:33:32.355292",
-   "last_seen": "2026-12-21T22:08:38.874098",
+   "last_seen": "2026-12-22T08:43:35.145310",
    "alerted": 1,
    "alerted_at": null,
    "event_time": null,
@@ -22861,7 +22905,7 @@
    ],
    "published": "2026-12-20T01:17:31",
    "first_seen": "2026-12-20T07:50:53.541225",
-   "last_seen": "2026-12-21T22:08:38.874909",
+   "last_seen": "2026-12-22T08:43:35.146304",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -22890,7 +22934,7 @@
    ],
    "published": "2026-12-17T11:59:05",
    "first_seen": "2026-12-20T07:50:53.539786",
-   "last_seen": "2026-12-21T22:08:38.873306",
+   "last_seen": "2026-12-22T08:43:35.143413",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -22919,7 +22963,7 @@
    ],
    "published": "2026-12-16T04:44:13",
    "first_seen": "2026-12-18T23:34:33.367666",
-   "last_seen": "2026-12-21T22:08:38.873322",
+   "last_seen": "2026-12-22T08:43:35.143434",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -22977,7 +23021,7 @@
    ],
    "published": "2026-12-14T11:53:54",
    "first_seen": "2026-12-16T03:39:54.005701",
-   "last_seen": "2026-12-21T22:08:38.873289",
+   "last_seen": "2026-12-22T08:43:35.143378",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -23006,7 +23050,7 @@
    ],
    "published": "2026-12-14T13:30:00",
    "first_seen": "2026-12-15T04:45:49.899279",
-   "last_seen": "2026-12-21T22:08:38.873241",
+   "last_seen": "2026-12-22T08:43:35.143343",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24660,7 +24704,7 @@
    ],
    "published": "2026-12-21T03:42:28.219000",
    "first_seen": "2026-12-21T08:39:51.570132",
-   "last_seen": "2026-12-21T22:08:38.875495",
+   "last_seen": "2026-12-22T08:43:35.147439",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24689,7 +24733,7 @@
    ],
    "published": "2026-12-20T18:52:37",
    "first_seen": "2026-12-20T23:18:29.560148",
-   "last_seen": "2026-12-21T22:08:38.874749",
+   "last_seen": "2026-12-22T08:43:35.146047",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24809,7 +24853,7 @@
    ],
    "published": null,
    "first_seen": "2026-12-04T21:59:27.462321",
-   "last_seen": "2026-12-21T22:08:38.874228",
+   "last_seen": "2026-12-22T08:43:35.145534",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24842,7 +24886,7 @@
    ],
    "published": null,
    "first_seen": "2026-12-04T21:59:27.462299",
-   "last_seen": "2026-12-21T22:08:38.874221",
+   "last_seen": "2026-12-22T08:43:35.145513",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24875,7 +24919,7 @@
    ],
    "published": null,
    "first_seen": "2026-12-04T21:59:27.462275",
-   "last_seen": "2026-12-21T22:08:38.874212",
+   "last_seen": "2026-12-22T08:43:35.145497",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24908,7 +24952,7 @@
    ],
    "published": null,
    "first_seen": "2026-12-04T21:59:27.462260",
-   "last_seen": "2026-12-21T22:08:38.874204",
+   "last_seen": "2026-12-22T08:43:35.145483",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24941,7 +24985,7 @@
    ],
    "published": null,
    "first_seen": "2026-12-04T21:59:27.462145",
-   "last_seen": "2026-12-21T22:08:38.874159",
+   "last_seen": "2026-12-22T08:43:35.145401",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -24974,7 +25018,7 @@
    ],
    "published": null,
    "first_seen": "2026-12-04T21:59:27.462094",
-   "last_seen": "2026-12-21T22:08:38.874126",
+   "last_seen": "2026-12-22T08:43:35.145363",
    "alerted": 0,
    "alerted_at": null,
    "event_time": null,
@@ -25243,74 +25287,34 @@
    "alerted_at": null,
    "event_time": null,
    "url_is_direct": 1
-  },
-  {
-   "fingerprint": "2795c1d8e775a6cfda77dffa9b1971f4",
-   "title": "Thanks. It was protest against ai of course. Asked my friend for a dog picture and did the rest.",
-   "summary": "Thanks. It was protest against ai of course. Asked my friend for a dog picture and did the rest.",
-   "url": "https://bsky.app/profile/tamelaredfin.bsky.social/post/3mzvesr3qc223",
-   "source": "Bluesky: AI protest",
-   "source_type": "bluesky",
-   "score": 84,
-   "status": "REPORTED",
-   "region": "unknown",
-   "place": "",
-   "event_date": null,
-   "is_future": 0,
-   "temporality": "unknown",
-   "reasons": [
-    "high-signal phrase: protest against ai",
-    "AI subject: ai",
-    "protest action: protest",
-    "anti-AI stance: against ai",
-    "AI and protest terms in close proximity"
-   ],
-   "published": "2026-11-09T16:45:44.735000",
-   "first_seen": "2026-11-09T23:27:58.783980",
-   "last_seen": "2026-11-10T09:34:12.304007",
-   "alerted": 0,
-   "alerted_at": null,
-   "event_time": null,
-   "url_is_direct": 1
   }
  ],
  "new_this_run": [
-  "6c57a14a809f0cf5fc8c31504afa8905",
-  "18468d2bea4ead75b409bae0a7385d7a",
-  "c1bad544bee85875415e338357dbf979",
-  "ea25b5634d9039df683b107e3f94206a",
-  "7df317eb103d3e92177e39ec8c292a12",
-  "7adbc0a1a5153a2ff2301ada634a6cef",
-  "c273181040c1b9f1cf62359d34489316",
-  "722dc93cf59ea48126209b1e5f0569d8",
-  "6cca1a44e7a642d0474a26c96a4e2e00",
-  "005771464575e627681e7fb40b69e6e1",
-  "7a8d7830e4638f290aca1c65789378ef",
-  "db9ca5fd0082e7f6de3219bc3e874e77",
-  "0591a7ba77837eeb46462ddd9c107185",
-  "5fc773c4874e1c892118b627db46b738",
-  "1fecdc61189fcff041daf89586bc2242",
-  "642233d8201dca367663bccb8f50de05",
-  "f3394be5fde63e5734e7c8ab2e42ff6c",
-  "4eaa8ba033d0e805ecd813f0f6940c49",
-  "9890c3568eebd66c4df25a146551a439",
-  "a788221d1a5554110fbb8f55075ca69a",
-  "5a7eb84a236ee1778ce0bf3f0c8c113d",
-  "3a049789c8472276a5f13887fbc24412",
-  "026731b6c42563ab1ce03cbb8d6e7646",
-  "fddfaa88425353e1702ca509379a5e3e",
-  "dfb49a4137f164b5c2679354087603d6",
-  "eb7749ccc2a6be7e1eba9628e355f827",
-  "826f5bf70878b313e7ef22a693049a71",
-  "fd73bfb0964dfc477f1ecc5a26ad14b0",
-  "72dd9bed7cd42a60f79bd0f1ce6c0d6c",
-  "d884e91749ce60a36e4290dd65fbf753",
-  "6a66def242e6723b6cda7f8f3c297c8b"
+  "6d43ce4832da7ad8dcc82557f5250f4a",
+  "80cb048644fc8f271ffa5872b18855be",
+  "cb2961ee2f53eb7bf7f608595b01d815",
+  "d939ca1058868bc68ef53937d90484f4",
+  "9907427153eed62499eccc597620a1b0",
+  "f9282ec63f4208d75440fd044e98f005",
+  "f52c9873c217aa9f178bda4c0e9da7db",
+  "e793bd1e291fcff0bd9ae1a7caab9d36",
+  "407b3efbdad7ccf111c9d636a84e29d7",
+  "86d58c6a3c23ca7f0edeb31ac8b68fff",
+  "e5e39822f4241aab523e840ac8dadf2b",
+  "2e72096c37d004069288179f6d20d4ba",
+  "eecc8f7c409bf72bb520f06a482cbca7",
+  "0180878d53781ff57138fe570bb227b8",
+  "30904752f29b0ed0e579a1e7da3abc26",
+  "ff938c88f090ac57ed227710b6562fae",
+  "aea6746be2240ee60d8c76fd501266fb",
+  "233de7154a141bb8e502518ec649167a",
+  "4de8c34242e9bf0d992f1489cc6ac061",
+  "eb9612b037747da9e5c30aeb3f68ffbe"
  ],
  "runs": [
   {
-   "id": 416,
-   "started_at": "2026-12-21T21:57:14.417502",
+   "id": 417,
+   "started_at": "2026-12-22T08:32:39.614143",
    "finished_at": null,
    "collected": null,
    "scored": null,
@@ -25318,6 +25322,27 @@
    "confirmed": null,
    "alerts_sent": null,
    "stats": {},
+   "error": null
+  },
+  {
+   "id": 416,
+   "started_at": "2026-12-21T21:57:14.417502",
+   "finished_at": "2026-12-21T22:08:51.560221",
+   "collected": 2556,
+   "scored": 2237,
+   "new_signals": 31,
+   "confirmed": 1,
+   "alerts_sent": 5,
+   "stats": {
+    "google_news": 293,
+    "rss": 358,
+    "sites": 1454,
+    "reddit": 0,
+    "bluesky": 394,
+    "gdelt": 11,
+    "bing_news": 42,
+    "mobilize": 4
+   },
    "error": null
   },
   {
@@ -25692,27 +25717,6 @@
     "sites": 1652,
     "reddit": 0,
     "bluesky": 387,
-    "gdelt": 1,
-    "bing_news": 30,
-    "mobilize": 4
-   },
-   "error": null
-  },
-  {
-   "id": 397,
-   "started_at": "2026-12-14T04:51:49.573931",
-   "finished_at": "2026-12-14T05:00:28.246691",
-   "collected": 2969,
-   "scored": 2555,
-   "new_signals": 11,
-   "confirmed": 0,
-   "alerts_sent": 0,
-   "stats": {
-    "google_news": 251,
-    "rss": 378,
-    "sites": 1920,
-    "reddit": 0,
-    "bluesky": 385,
     "gdelt": 1,
     "bing_news": 30,
     "mobilize": 4
